@@ -1,0 +1,58 @@
+[
+    {
+        "id":1 ,
+        "title": "Senior Developer",
+        "type": "Full-Time",
+        "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+        "location": "Boston, MA",
+        "salary":"$70 - $80",
+        "company": {
+            "name": "Neo-Tech",
+            "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+            "contactEmail": "neo.contact@gmail.com",
+            "contactPhone":"0700000001" 
+        }
+    },
+    {
+        "id":2 ,
+        "title": "Junior Developer",
+        "type": "Part-Time",
+        "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+        "location": "Boston, MA",
+        "salary":"$60 - $65",
+        "company": {
+            "name": "Neo-Tech",
+            "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+            "contactEmail": "neo.contact@gmail.com",
+            "contactPhone":"0700000001" 
+         }
+    },
+    {
+        "id": 3,
+        "title": "Code Reviwer",
+        "type": "Full-Time",
+        "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+        "location": "Nakuru, MA",
+        "salary":"$90 - $100",
+        "company": {
+            "name": "Neo-Tech",
+            "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+            "contactEmail": "neo.contact@gmail.com",
+            "contactPhone":"0700000001" 
+        }
+    },
+    {
+        "id":4 ,
+        "title": "Entry Developer",
+        "type": "Full-Time",
+        "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+        "location": "Nakuru, Sita",
+        "salary":"$70 - $80",
+        "company": {
+            "name": "Neo-Tech",
+            "description":"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur impedit facilis eum corrupti,",
+            "contactEmail": "neo.contact@gmail.com",
+            "contactPhone":"0700000001" 
+        }
+    }
+]
