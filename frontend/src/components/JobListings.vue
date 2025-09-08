@@ -15,12 +15,12 @@
 </template>
 
 <script setup>
-import JobData from "@/jobs.json";
+import axios from "axios";
 import JobListing from "./JobListing.vue";
-import { ref } from "vue";
+import { onMounted, ref } from "vue";
 import { RouterLink } from "vue-router";
 
-const jobs = ref(JobData);
+const jobs = ref([]);
 
 defineProps({
     limit:Number,
@@ -28,5 +28,16 @@ defineProps({
         type: Boolean,
         default: false
     }
+})
+
+onMounted(async() => {
+  try {
+    const response = await axios.get('http://localhost:5000/jobs');
+    jobs.value = response.data;
+    
+  } catch (error) {
+    console.error('Error fetching jobs')
+    
+  }
 })
 </script>
