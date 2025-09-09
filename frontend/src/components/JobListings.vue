@@ -3,8 +3,13 @@
     <div class="container-xl lg:container m-auto">
       <h2 class="text-3xl font-bold text-green-600 mb-5 text-center">Browse Jobs</h2>
 
-      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
-        <JobListing v-for="job in jobs.slice(0, limit || jobs.length)" :key="job.id" :job="job" />
+      <!-- vue-spinner while data is loading  -->
+       <div v-if="state.isLoading" class="text-center text-gray-500 px-6">
+        <PulseLoader />
+       </div>
+
+      <div v-else class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <JobListing v-for="job in state.jobs.slice(0, limit || state.jobs.length)" :key="job.id" :job="job" />
       </div>
     </div>
   </section>
@@ -17,10 +22,14 @@
 <script setup>
 import axios from "axios";
 import JobListing from "./JobListing.vue";
-import { onMounted, ref } from "vue";
+import { onMounted,reactive , ref } from "vue";
+import PulseLoader from 'vue-spinner/src/PulseLoader.vue'
 import { RouterLink } from "vue-router";
 
-const jobs = ref([]);
+const state = reactive({
+  jobs : [],
+  isLoading : true
+})
 
 defineProps({
     limit:Number,
@@ -32,12 +41,14 @@ defineProps({
 
 onMounted(async() => {
   try {
-    const response = await axios.get('http://localhost:5000/jobs');
-    jobs.value = response.data;
+    const response = await axios.get('/api/jobs');
+    state.jobs = response.data;
     
   } catch (error) {
     console.error('Error fetching jobs')
     
+  } finally{
+    state.isLoading = false
   }
 })
 </script>

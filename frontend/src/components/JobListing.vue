@@ -25,7 +25,7 @@
         {{ job.location }}
       </div>
 
-      <RouterLink to="'/job/' + job.id"> Read More</RouterLink>
+      <RouterLink :to="'/jobs/' + job.id"> Read More</RouterLink>
     </div>
   </div>
 </template>

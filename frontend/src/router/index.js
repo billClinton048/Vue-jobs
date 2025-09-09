@@ -1,8 +1,9 @@
 import { createRouter, createWebHistory } from "vue-router";
 import HomeView from "../views/HomeView.vue";
-import AboutView from "../views/AboutView.vue";
+import JobsView from "../views/JobsView.vue";
 import AddJobView from "../views/AddJobView.vue";
 import NotFoundView from "@/views/NotFoundView.vue";
+import JobView from "@/views/JobView.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -13,9 +14,9 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: "/about",
-      name: "about",
-      component: AboutView,
+      path: "/jobs",
+      name: "jobs",
+      component: JobsView,
     },
     {
       path: "/add/job",
@@ -23,10 +24,15 @@ const router = createRouter({
       component: AddJobView,
     },
     {
-      path: '/:catchAll(.*)',
+      path: "/jobs/:id",
+      name: "job",
+      component: JobView
+    },
+    {
+      path: "/:catchAll(.*)",
       name: "not-found",
-      component: NotFoundView
-    }
+      component: NotFoundView,
+    },
   ],
 });
 

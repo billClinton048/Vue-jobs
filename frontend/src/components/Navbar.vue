@@ -12,8 +12,8 @@
               <RouterLink :class="[isActiveLink('/') ? 'bg-green-900' : 'hover:bg-gray-700 hover:text-white', 'text-white','py-2','px-3','rounded-md']" to="/"
                 >Home</RouterLink
               >
-              <RouterLink to="/about" :class="[isActiveLink('/about') ? 'bg-green-900' : 'hover:bg-gray-700 hover:text-white', 'text-white','py-2','px-3','rounded-md']" 
-                >About</RouterLink
+              <RouterLink to="/jobs" :class="[isActiveLink('/jobs') ? 'bg-green-900' : 'hover:bg-gray-700 hover:text-white', 'text-white','py-2','px-3','rounded-md']" 
+                >Jobs</RouterLink
               >
               <RouterLink to="/add/job" :class="[isActiveLink('/add/job') ? 'bg-green-900' : 'hover:bg-gray-700 hover:text-white', 'text-white','py-2','px-3','rounded-md']" 
                 >Add job</RouterLink
