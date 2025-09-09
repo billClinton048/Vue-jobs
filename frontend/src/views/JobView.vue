@@ -1,5 +1,5 @@
 <template>
-  <section>
+  <section v-if="!state.isLoading">
     <div class="grid grid-cols-3 gap-5 max-w-7xl mx-auto px-2 py-3 bg-blue-50">
       <!-- Main div -->
       <div class="bg-white col-span-2 flex flex-col gap-10">
@@ -20,7 +20,7 @@
       <div class="col-span-1">
         <div class="border-b pb-3 border-gray-500">
           <h2>Company Info</h2>
-          <h3>{{ state.job.company.name }}</h3>
+          <h3>{{ state.job.company.name  }}</h3>
           <p>{{ state.job.company.description }}</p>
         </div>
 
@@ -40,9 +40,13 @@
       </div>
     </div>
   </section>
+  <div v-else class="text-center py-6 ">
+    <PulseLoader  />
+  </div>
 </template>
 
 <script setup>
+import PulseLoader from 'vue-spinner/src/PulseLoader.vue';
 import { onMounted, reactive } from 'vue';
 import { useRoute, RouterLink } from 'vue-router';
 import axios from 'axios';

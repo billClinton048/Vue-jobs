@@ -15,7 +15,7 @@
   </section>
   <section v-if="showButton" class="m-auto max-w-lg my-10 px-6">
 
-    <RouterLink to="/about" class="block bg-black text-white text-center px-6 py-4 rounded-lg hover:bg-gray-700"> View All Jobs</RouterLink>
+    <RouterLink to="/jobs" class="block bg-black text-white text-center px-6 py-4 rounded-lg hover:bg-gray-700"> View All Jobs</RouterLink>
   </section>
 </template>
 

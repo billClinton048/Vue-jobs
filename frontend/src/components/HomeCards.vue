@@ -8,7 +8,7 @@
           <p class="mt-2 mb-4">Browse our vue jobs and start you career today</p>
 
           <RouterLink
-            to="/about"
+            to="/jobs"
             class="inline-block bg-black text-white rounded-lg px-4 py-2 hover:bg-gray-700"
             >Browse Jobs</RouterLink
           >
